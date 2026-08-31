@@ -204,7 +204,10 @@ Dibuat oleh: [Nama Siswa / Kelompok] - Kelas: [Kelas]`;
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-gray-200">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 rounded-xl bg-red-800 text-white flex items-center justify-center font-bold text-lg shadow-md">
+            <div
+              style={{ backgroundColor: "#8E1616", color: "#ffffff" }}
+              className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-lg shadow-md"
+            >
               🌳
             </div>
             <div>
@@ -216,27 +219,43 @@ Dibuat oleh: [Nama Siswa / Kelompok] - Kelas: [Kelas]`;
               </p>
             </div>
           </div>
-          <nav className="hidden md:flex space-x-6 text-sm font-semibold text-gray-600">
-            <a href="#pohon" className="hover:text-red-700 transition">
+          <nav className="flex items-center space-x-2 sm:space-x-5 text-xs sm:text-sm font-semibold text-gray-700">
+            <a
+              href="#pohon"
+              className="hidden lg:inline hover:text-red-700 transition"
+            >
               Pohon Silsilah
             </a>
-            <a href="#migrasi" className="hover:text-red-700 transition">
+            <a
+              href="#migrasi"
+              className="hidden md:inline hover:text-red-700 transition"
+            >
               Jalur Migrasi
             </a>
-            <a href="#tokoh" className="hover:text-red-700 transition">
-              Garis Keturunan Tokoh
-            </a>
-            <a href="#kekerabatan" className="hover:text-red-700 transition">
-              Sistem Kekerabatan
-            </a>
-            <a href="#kuis" className="hover:text-red-700 transition">
-              Kuis Silsilah
+            <a
+              href="#tokoh"
+              className="hidden md:inline hover:text-red-700 transition"
+            >
+              Tokoh
             </a>
             <a
-              href="#tugas"
-              className="px-3 py-1.5 rounded-lg bg-red-800 text-white hover:bg-red-900 transition"
+              href="#kekerabatan"
+              className="hidden lg:inline hover:text-red-700 transition"
             >
-              Proyek Infografis
+              Kekerabatan
+            </a>
+            <a href="#kuis" className="hover:text-red-700 transition">
+              Kuis
+            </a>
+
+            {/* TOMBOL INFOGRAFIS DENGAN WARNA & TEKS KONTRAS */}
+            <a
+              href="#tugas"
+              style={{ backgroundColor: "#8E1616", color: "#ffffff" }}
+              className="px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl font-bold shadow-md hover:opacity-90 hover:shadow-lg transition-all duration-200 flex items-center gap-1.5 border border-red-950 no-underline"
+            >
+              <span>📊</span>
+              <span className="text-white font-bold">Proyek Infografis</span>
             </a>
           </nav>
         </div>
